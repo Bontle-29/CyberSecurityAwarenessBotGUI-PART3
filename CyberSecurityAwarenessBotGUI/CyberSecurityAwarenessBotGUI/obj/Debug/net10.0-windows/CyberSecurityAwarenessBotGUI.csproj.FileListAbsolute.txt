@@ -1,0 +1,17 @@
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.Form1.resources
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.AssemblyInfo.cs
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.exe
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.deps.json
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.runtimeconfig.json
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.dll
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.pdb
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.dll
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\refint\CyberSecurityAwarenessBotGUI.dll
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.pdb
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.genruntimeconfig.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\ref\CyberSecurityAwarenessBotGUI.dll
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\net10.0-windows\CyberSecurityAwarenessBotGUI.ChatbotMainForm.resources
